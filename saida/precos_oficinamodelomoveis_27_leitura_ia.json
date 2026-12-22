@@ -1,0 +1,1071 @@
+{
+ "arquivo": "Case_IA_Tabela_de_Precos_Exemplo.pdf",
+ "sha256": "fde2c2e6231d186d3c362d10688bb27bd2e4346b8a8afe732d3b36aa53b07add",
+ "data": "22/12/2026 01:30",
+ "ocultados": {
+  "e-mail": 1,
+  "telefone": 1,
+  "CNPJ": 1
+ },
+ "modelo": "claude-opus-5-6",
+ "motor": "cli",
+ "segundos": 50.7,
+ "tokens_entrada": 20630,
+ "tokens_saida": 8195,
+ "custo_usd": 0.30954899999999996,
+ "tabela": {
+  "fornecedor": "Oficina Modelo Móveis",
+  "numero": "27",
+  "vigencia_inicio": "2027-01-04",
+  "substitui": "26",
+  "total_paginas": 5,
+  "grades": [
+   "Grade 1",
+   "Grade 2",
+   "Grade 3",
+   "Grade 4",
+   "Couro"
+  ],
+  "condicoes": [
+   {
+    "tema": "IPI",
+    "texto": "Preços em reais (R$), por unidade, sem IPI. O IPI de 5% é destacado na nota fiscal.",
+    "pagina": 1
+   },
+   {
+    "tema": "Frete",
+    "texto": "Preços para entrega na cidade do Rio de Janeiro. Para outras cidades, o frete é cotado à parte.",
+    "pagina": 1
+   },
+   {
+    "tema": "Prazo",
+    "texto": "Prazo de produção: 45 dias úteis após a confirmação do pedido e o pagamento do sinal.",
+    "pagina": 1
+   },
+   {
+    "tema": "Pagamento",
+    "texto": "Pagamento: 30% de sinal e o restante na entrega. Desconto de 3% para pagamento à vista.",
+    "pagina": 1
+   },
+   {
+    "tema": "Tecido do cliente",
+    "texto": "Tecido do cliente (COM): usar o preço da Grade 1 e somar 8%. O cliente envia 10% a mais de tecido.",
+    "pagina": 1
+   },
+   {
+    "tema": "Medidas",
+    "texto": "Medidas em centímetros (largura × profundidade × altura), com variação de até 2 cm.",
+    "pagina": 1
+   },
+   {
+    "tema": "Vigência",
+    "texto": "Preços sujeitos a alteração sem aviso. Vale a tabela vigente na data do pedido.",
+    "pagina": 1
+   },
+   {
+    "tema": "Almofadas",
+    "texto": "Almofadas decorativas não inclusas. Pedidos com tecido do cliente (COM): ver as condições na página 1.",
+    "pagina": 3
+   }
+  ],
+  "produtos": [
+   {
+    "codigo": "JAT-01",
+    "produto": "Sofá Jatobá",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "180 × 95 × 80",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "9.870,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "10.540,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "11.620,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "12.380,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "15.900,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "JAT-02",
+    "produto": "Sofá Jatobá",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "220 × 95 × 80",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "12.950,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "1.389,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "15.210,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "16.240,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "20.850,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "JAT-03",
+    "produto": "Sofá Jatobá",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares com chaise",
+    "medidas": "280 × 160 × 80",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "17.480,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "18.750,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "20.530,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "21.920,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "28.140,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "CAM-01",
+    "produto": "Poltrona Cambará",
+    "categoria": "Estofados",
+    "configuracao": "Única",
+    "medidas": "78 × 82 × 95",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "4.290,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "4.580,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "5.040,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "nao_disponivel",
+      "impresso": null,
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "7.490,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ING-01",
+    "produto": "Poltrona Ingá",
+    "categoria": "Estofados",
+    "configuracao": "Com braços",
+    "medidas": "75 × 80 × 78",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "3.690,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "3.940,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "4.340,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "4.630,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "5.950,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ING-02",
+    "produto": "Poltrona Ingá",
+    "categoria": "Estofados",
+    "configuracao": "Sem braços",
+    "medidas": "62 × 80 × 78",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "3.150,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "3.360,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "3.700,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "3.950,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "5.080,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ARO-01",
+    "produto": "Chaise Aroeira",
+    "categoria": "Estofados",
+    "configuracao": "Única",
+    "medidas": "165 × 70 × 85",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "6.120,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "6.540,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "7.200,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "7.690,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "9.880,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "IPE-01",
+    "produto": "Sofá Ipê",
+    "categoria": "Estofados",
+    "configuracao": "Módulo de canto",
+    "medidas": "100 × 100 × 75",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "5.980,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "6.390,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "7.040,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "7.510,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "sob_consulta",
+      "impresso": null,
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "IPE-02",
+    "produto": "Sofá Ipê",
+    "categoria": "Estofados",
+    "configuracao": "Módulo central",
+    "medidas": "90 × 100 × 75",
+    "pagina": 2,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "4.870,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "5.200,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "5.730,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "6.110,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "7.860,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "IPE-03",
+    "produto": "Sofá Ipê",
+    "categoria": "Estofados",
+    "configuracao": "Módulo chaise",
+    "medidas": "90 × 160 × 75",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "6.640,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "7.090,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "7.810,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "8.340,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "10.720,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "IPE-04",
+    "produto": "Sofá Ipê",
+    "categoria": "Estofados",
+    "configuracao": "Pufe do módulo",
+    "medidas": "90 × 90 × 42",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "2.380,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "2.540,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "2.800,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "2.990,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "3.840,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "PER-01",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "2 lugares",
+    "medidas": "170 × 90 × 82",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "8.640,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "9.230,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "10.170,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "10.860,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "13.960,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "PER-02",
+    "produto": "Sofá Peroba",
+    "categoria": "Estofados",
+    "configuracao": "3 lugares",
+    "medidas": "210 × 90 × 82",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "10.980,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "11.730,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "12.920,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "13.800,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "17.730,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "SEI-01",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 50",
+    "medidas": "50 × 50 × 42",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "1.240,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "1.320,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "1.460,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "1.560,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "2.010,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "SEI-02",
+    "produto": "Pufe Seixo",
+    "categoria": "Estofados",
+    "configuracao": "Redondo Ø 70",
+    "medidas": "70 × 70 × 42",
+    "pagina": 3,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "1.690,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "1.800,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "1.990,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "preco",
+      "impresso": "2.120,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "2.730,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "BAS-180",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": null,
+    "medidas": "180 × 90 × 76",
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "6.850,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira",
+      "situacao": "preco",
+      "impresso": "7.320,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Laca off-white",
+      "situacao": "preco",
+      "impresso": "6.240,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "BAS-220",
+    "produto": "Mesa de jantar Basalto",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": null,
+    "medidas": "220 × 100 × 76",
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "8.190,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira",
+      "situacao": "preco",
+      "impresso": "8.760,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Laca off-white",
+      "situacao": "preco",
+      "impresso": "7.450,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "SAL-01",
+    "produto": "Cadeira Sálvia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": null,
+    "medidas": "48 × 55 × 82",
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó, tecido Grade 1",
+      "situacao": "preco",
+      "impresso": "1.890,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Freijó, tecido Grade 2",
+      "situacao": "preco",
+      "impresso": "2.040,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Freijó, couro",
+      "situacao": "preco",
+      "impresso": "2.380,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira, tecido Grade 1",
+      "situacao": "preco",
+      "impresso": "1.990,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira, tecido Grade 2",
+      "situacao": "preco",
+      "impresso": "2.140,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira, couro",
+      "situacao": "preco",
+      "impresso": "2.480,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "QUA-45",
+    "produto": "Mesa lateral Quartzo",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": null,
+    "medidas": "Ø 45 × 55",
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Mármore branco",
+      "situacao": "preco",
+      "impresso": "2.480,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Mármore Marquina",
+      "situacao": "preco",
+      "impresso": "2.690,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Travertino",
+      "situacao": "preco",
+      "impresso": "2.350",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ALE-65",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 65 cm (balcão)",
+    "medidas": null,
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "1.390,00",
+      "riscado": "1.650,00",
+      "promocao_ate": "2027-01-31"
+     },
+     {
+      "acabamento": "Preto fosco",
+      "situacao": "preco",
+      "impresso": "1.480,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ALE-75",
+    "produto": "Banqueta Alecrim",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": "Assento a 75 cm (bar)",
+    "medidas": null,
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "1.720,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Preto fosco",
+      "situacao": "preco",
+      "impresso": "1.560,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "ARD-160",
+    "produto": "Aparador Ardósia",
+    "categoria": "Mesas, cadeiras e aparadores",
+    "configuracao": null,
+    "medidas": "160 × 45 × 80",
+    "pagina": 4,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "5.980,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Nogueira",
+      "situacao": "preco",
+      "impresso": "6.420,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Laca colorida",
+      "situacao": "sob_consulta",
+      "impresso": null,
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "JUC-01",
+    "produto": "Poltrona Juçara",
+    "categoria": "Lançamentos 2027",
+    "configuracao": null,
+    "medidas": "80 × 85 × 90",
+    "pagina": 5,
+    "precos": [
+     {
+      "acabamento": "Grade 1",
+      "situacao": "preco",
+      "impresso": "5.290,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 2",
+      "situacao": "preco",
+      "impresso": "5.640,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 3",
+      "situacao": "preco",
+      "impresso": "6.180,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Grade 4",
+      "situacao": "nao_disponivel",
+      "impresso": null,
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Couro",
+      "situacao": "preco",
+      "impresso": "7.350,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   },
+   {
+    "codigo": "CAL-01",
+    "produto": "Mesa de centro Calcário",
+    "categoria": "Lançamentos 2027",
+    "configuracao": null,
+    "medidas": "100 × 60 × 35",
+    "pagina": 5,
+    "precos": [
+     {
+      "acabamento": "Freijó",
+      "situacao": "preco",
+      "impresso": "3.780,00",
+      "riscado": null,
+      "promocao_ate": null
+     },
+     {
+      "acabamento": "Travertino",
+      "situacao": "preco",
+      "impresso": "4.250,00",
+      "riscado": null,
+      "promocao_ate": null
+     }
+    ]
+   }
+  ],
+  "correcoes": [
+   {
+    "codigo": "CAM-01",
+    "acabamento": "Couro",
+    "tipo": "preco_corrigido",
+    "valor": "7.940,00",
+    "data": null,
+    "texto": "Poltrona Cambará (CAM-01), couro: R$ 7.940,00. O valor impresso na página 2 está errado.",
+    "pagina": 4
+   },
+   {
+    "codigo": "QUA-45",
+    "acabamento": "Travertino",
+    "tipo": "fim_de_linha",
+    "valor": null,
+    "data": "2027-03-31",
+    "texto": "Mesa lateral Quartzo em Travertino (QUA-45) sai de linha em 31/03/2027. Pedidos aceitos até essa data.",
+    "pagina": 4
+   },
+   {
+    "codigo": "ALE-65",
+    "acabamento": "Freijó",
+    "tipo": "preco_futuro",
+    "valor": "1.650,00",
+    "data": "2027-01-31",
+    "texto": "Banqueta Alecrim 65 cm em Freijó (ALE-65): depois de 31/01/2027, volta a valer R$ 1.650,00.",
+    "pagina": 4
+   }
+  ]
+ }
+}

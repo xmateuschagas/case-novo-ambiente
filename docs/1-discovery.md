@@ -1,6 +1,6 @@
 # 1. Discovery: quem entrevistar e o que medir
 
-Prazo proposto: uma semana. Antes das entrevistas, eu acompanharia uma tabela sendo digitada do começo ao fim. O que as pessoas fazem costuma ser diferente do que elas descrevem.
+Antes das entrevistas, eu acompanharia uma tabela sendo digitada do começo ao fim. O que as pessoas fazem costuma ser diferente do que elas descrevem.
 
 ## A primeira pergunta
 
